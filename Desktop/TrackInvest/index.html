@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TrackInvest</title>
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+  <div class="card">
+    <h1>Investment Tracker</h1>
+    <form id="investmentForm">
+      <label for="date">Date</label>
+      <input type="date" id="date" name="date" required />
+
+      <label for="fiatType">Fiat Type</label>
+      <input type="text" id="fiatType" name="fiatType" placeholder="e.g. BTC, ETH" required />
+
+      <label for="fiatPrice">Fiat Price (USD)</label>
+      <input type="number" id="fiatPrice" name="fiatPrice" step="0.01" min="0" placeholder="0.00" required />
+
+      <label for="investmentCost">Investment Cost (PHP)</label>
+      <input type="number" id="investmentCost" name="investmentCost" step="0.01" min="0" placeholder="0.00" required />
+
+      <button type="submit">Calculate</button>
+    </form>
+    <hr><br>
+    <table border="1" cellpadding="8" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Date</th>
+      <th>Fiat Name</th>
+      <th>Fiat Price</th>
+      <th>Investment Cost (PHP)</th>
+      <th>Fiat Price Change</th>
+      <th>Total Investments</th>
+      <th>Projected Losses/Gains</th>
+    </tr>
+  </thead>
+  <tbody id="tableBody">
+    <tr>
+      <td id="outDate"></td>
+      <td id="outFiatName"></td>
+      <td id="outFiatPrice"></td>
+      <td id="outInvestmentCost"></td>
+      <td id="outPriceChange"></td>
+      <td id="outTotalInvestments"></td>
+      <td id="outProjectedGains"></td>
+    </tr>
+  </tbody>
+</table>
+  </div>
+
+<script src="index.js"></script>
+
+</body>
+</html>
